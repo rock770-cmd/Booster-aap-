@@ -24,4 +24,4 @@ High-performance system optimization and game booster utility designed to clear 
 
 ## ⚠️ Notes
 * Performance results can vary depending on device hardware, OS version, and background apps.
-* Make sure Google Drive sharing is set to **Anyone with the link** so viewers can open the video without permission errors.
+* Make sure Google Drive sharing is set to **Anyone with the link** so viewers can open the video without permission 

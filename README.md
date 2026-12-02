@@ -12,8 +12,7 @@ High-performance system optimization and game booster utility designed to clear 
 
 ---
 
-## 🎥 Showcase Video
-[▶️ ](https://drive.google.com/file/d/1qd4Eq3ny7UfIYtCqMKYgp75WZTUIbieg/view?usp=drivesdk)
+## 🎥 Showcase Video https://drive.google.com/file/d/1qd4Eq3ny7UfIYtCqMKYgp75WZTUIbieg/view?usp=drivesdk)
 
 ---
 
@@ -24,4 +23,4 @@ High-performance system optimization and game booster utility designed to clear 
 
 ## ⚠️ Notes
 * Performance results can vary depending on device hardware, OS version, and background apps.
-* Make sure Google Drive sharing is set to **Anyone with the link** so viewers can open the video without permission 
+* Make sure Google Drive sharing is set to **Anyone with the link so viewers can open the video without permission 
